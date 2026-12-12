@@ -13,6 +13,7 @@ set hidden
 set cursorline
 set noruler
 set mouse=a
+set term=builtin_ansi
 
 set noexpandtab
 set tabstop=4
@@ -49,9 +50,6 @@ let g:netrw_banner=0
 let g:netrw_menu=0
 let g:netrw_bufsettings = 'noma nomod nu nobl nowrap ro'
 
-syntax on
-filetype plugin indent on
-
 set path+=./**
 set wildmenu
 set wildoptions=pum,fuzzy
@@ -60,4 +58,8 @@ set wildignore+=node_modules/*,tags
 set completeopt=menu,menuone,noselect,noinsert,popup
 
 set guioptions=aegit
-set guifont=NotoSansM\ Nerd\ Font\ Mono\ ExtraCondensed\ ExtraLight\ 20
+set guifont=Iosevka\ ExtraLight\ 18
+
+syntax enable
+colorscheme custom
+filetype plugin indent on
