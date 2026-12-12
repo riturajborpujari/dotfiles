@@ -1,3 +1,8 @@
+hi clear
+let g:colors_name = 'custom'
+
+let s:t_Co = has('gui_running') ? 16777216 : str2nr(&t_Co)
+let s:tgc = has('termguicolors') && &termguicolors && !has('gui_running')
 if has('termguicolors')
     " Turns on true terminal colors
     let &t_8f = "\<Esc>[38;2;%lu;%lu;%lum"
@@ -32,6 +37,7 @@ hi! link Float String
 
 "hi Statement guifg=#efefef cterm=NONE
 "hi Statement guifg=#66bbff cterm=NONE
+hi Statement guifg=#d0e0d0 gui=NONE cterm=NONE
 hi! link Statement Type
 hi! link Conditional Statement
 hi! link Repeat Statement
@@ -60,8 +66,8 @@ hi Comment guifg=#e08030
 hi ColorColumn guibg=#1d1d1d
 hi CursorLine cterm=NONE guibg=#1d1d1d guifg=NONE
 hi CursorLineNr cterm=NONE guifg=#f5c04b
-hi StatusLine guifg=#f5c04b guibg=#282828 cterm=NONE gui=NONE
-hi StatusLineNC guifg=#d0d0d0 guibg=#363636 cterm=NONE
+hi StatusLine guifg=#d0d0d0 guibg=#282828 cterm=bold gui=NONE
+hi StatusLineNC guifg=#808080 guibg=#363636 cterm=NONE
 hi! link Tabline LineNrAbove
 hi! link TablineFill LineNrAbove
 hi! link TablineSel StatusLine
